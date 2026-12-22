@@ -1,0 +1,33 @@
+{
+  "lines": [
+    { "id": "python", "name": "Python" },
+    { "id": "fastapi", "name": "FastAPI" },
+    { "id": "ai", "name": "AI tools" }
+  ],
+  "modules": [
+    { "n": 1, "line": "python", "short": "Setup and tools", "goal": "Start a project with uv, run it, check it with ruff and debug it", "dir": "01-setup" },
+    { "n": 2, "line": "python", "short": "Core language", "goal": "Predict mutability, identity, truthiness, slicing and unpacking", "dir": "02-core" },
+    { "n": 3, "line": "python", "short": "Functions", "goal": "Use argument rules, closures and scope, and write a decorator", "dir": "03-functions" },
+    { "n": 4, "line": "python", "short": "Iterators", "goal": "Pick the right collection and process data lazily", "dir": "04-iterators" },
+    { "n": 5, "line": "python", "short": "Classes", "goal": "Use special methods, properties, dataclasses and protocols", "dir": "05-classes" },
+    { "n": 6, "line": "python", "short": "Errors and files", "goal": "Handle errors, write context managers and lay out a package", "dir": "06-errors" },
+    { "n": 7, "line": "python", "short": "Type hints", "goal": "Type a small codebase, including generics", "dir": "07-types" },
+    { "n": 8, "line": "python", "short": "Testing", "goal": "Write pytest fixtures, parametrized tests and mocks", "dir": "08-testing" },
+    { "n": 9, "line": "python", "short": "Concurrency", "goal": "Choose between threads, processes and asyncio, and explain the GIL", "dir": "09-concurrency" },
+    { "n": 10, "line": "python", "short": "Internals", "goal": "Explain what CPython does with your code, and measure before you speed it up", "dir": "10-internals" },
+    { "n": 11, "line": "fastapi", "short": "Routes, Pydantic", "goal": "Build a validated, documented API" },
+    { "n": 12, "line": "fastapi", "short": "Database", "goal": "Use async SQLAlchemy and Alembic migrations with PostgreSQL" },
+    { "n": 13, "line": "fastapi", "short": "Security, errors", "goal": "Structure a service with dependencies and protect it with tokens" },
+    { "n": 14, "line": "fastapi", "short": "Test and deploy", "goal": "Test the API, put it in Docker and deploy it" },
+    { "n": 15, "line": "ai", "short": "Model APIs", "goal": "Use streaming, structured output and tool calls, and track cost" },
+    { "n": 16, "line": "ai", "short": "Prompting", "goal": "Improve a prompt by measuring it" },
+    { "n": 17, "line": "ai", "short": "Qdrant", "goal": "Search by meaning, with filters and hybrid search" },
+    { "n": 18, "line": "ai", "short": "RAG", "goal": "Answer questions from documents, with sources" },
+    { "n": 19, "line": "ai", "short": "MCP", "goal": "Build, test and connect an MCP server and client" },
+    { "n": 20, "line": "ai", "short": "LangChain", "goal": "Build an agent with tools and middleware" },
+    { "n": 21, "line": "ai", "short": "LangGraph", "goal": "Build a stateful agent with branching, memory and human approval" },
+    { "n": 22, "line": "ai", "short": "Evaluation", "goal": "Measure an agent's quality and defend it against prompt injection" },
+    { "n": 23, "line": "ai", "short": "Other AI tools", "goal": "Know what each tool is for" },
+    { "n": 24, "line": "ai", "short": "The big project", "goal": "Join FastAPI, Qdrant, MCP, LangChain and LangGraph in one application" }
+  ]
+}
